@@ -11,21 +11,21 @@ public class G {
         StringTokenizer st = new StringTokenizer(br.readLine());
         int loop = Integer.parseInt(st.nextToken());
         int target = Integer.parseInt(st.nextToken());
-        int[] arr = new int[loop];
+        long[] arr = new long[loop];
         st = new StringTokenizer(br.readLine());
-        int low = 0;
-        int high = 0;
+        long low = 0;
+        long high = 0;
         for (int i = 0; i < loop; i++) {
-            arr[i] = Integer.parseInt(st.nextToken());
+            arr[i] = Long.parseLong(st.nextToken());
             if (arr[i] > low) {
                 low = arr[i];
             }
             high += arr[i];
         }
-        int ans = high;
+        long ans = high;
         while (low <= high) {
-            int mid = low + (high - low) / 2;
-            int sum = 0;
+            long mid = low + (high - low) / 2;
+            long sum = 0;
             int count = 1;
             for (int i = 0; i < loop; i++) {
                 if (sum + arr[i] <= mid) {

@@ -40,7 +40,6 @@ public class F {
                 }
             }
             int last = left;
-
             pw.println(last - first);
         }
         pw.flush();

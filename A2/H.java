@@ -17,7 +17,6 @@ public class H {
         st = new StringTokenizer(br.readLine());
         for (int i = 0; i < n; i++) {
             arr[i] = Integer.parseInt(st.nextToken());
-
             if (arr[i] > high) {
                 high = arr[i];
             }
@@ -29,7 +28,6 @@ public class H {
             for (int i = 0; i < n; i++) {
                 count += arr[i] / mid;
             }
-
             if (count >= k) {
                 ans = mid;
                 low = mid + 1;
