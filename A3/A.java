@@ -8,7 +8,7 @@ public class A {
         if (x >= y) {
             return;
         }
-
+        
         int mid = x + (y - x) / 2;
         mergeSort(arr, x, mid);
         mergeSort(arr, mid + 1, y);
